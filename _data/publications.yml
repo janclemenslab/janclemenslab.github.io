@@ -8,7 +8,7 @@
   title: >-
     A new blueprint for Neuroecology: let’s meet the animals where they behave
   citation: >-
-    __2026__, in revision
+    __2026__, accepted at Current Biology
 
 - year: 2026
   authors: >-
@@ -31,7 +31,7 @@
   title: >-
     A shared circuit architecture for multiscale signal recognition in crickets
   citation: >-
-    __2026__, submitted
+    __2026__, under review
   links:
     - label: >-
         preprint
@@ -52,7 +52,7 @@
   title: >-
     Quadratic and adaptive computations yield an efficient representation of song in _Drosophila_ auditory receptor neurons
   citation: >-
-    __2026__, in review
+    __2026__, in revision
   links:
     - label: >-
         preprint
@@ -73,7 +73,7 @@
   title: >-
     Abdominal-B neurons selectively drive vibrations in _Drosophila_
   citation: >-
-    __2026__, submitted
+    __2026__, in revision
   links:
     - label: >-
         biorxiv preprint
@@ -95,7 +95,7 @@
   title: >-
     `Etho`: A Python framework for coordinating stimuli, data acquisition, and hardware control in neuroscience experiments
   citation: >-
-    __2026__, submitted
+    __2026__, accepted at JOSS
   links:
     - label: >-
         preprint
