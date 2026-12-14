@@ -27,6 +27,18 @@
 
 - year: 2026
   authors: >-
+    Luiza F Passos, Anja Hutschenreiter, Margarita B Jaramillo, Emanuele Cissello, __Jan Clemens__, Filippo Aureli, Serge Wich
+  title: >-
+    Breaking through the noise in passive acoustic monitoring: Evaluating commercial and open-source tools for automated detection of highly variable primate vocalizations
+  citation: >-
+    __2025__, accepted at American Journal of Primatology
+  links:
+    - label: >-
+        code
+      url: "https://github.com/janclemenslab/das"
+
+- year: 2026
+  authors: >-
     __Winston Mann__, __Daesung Cho__, Dave Gray, Matthias Henning, __Jan Clemens__,
   title: >-
     A shared circuit architecture for multiscale signal recognition in crickets
@@ -184,18 +196,6 @@
     - label: >-
         code
       url: "https://github.com/janclemenslab/anurogryllus-resonance"
-
-- year: 2025
-  authors: >-
-    Luiza F Passos, Anja Hutschenreiter, Margarita B Jaramillo, Emanuele Cissello, __Jan Clemens__, Filippo Aureli, Serge Wich
-  title: >-
-    Breaking through the noise in passive acoustic monitoring: Evaluating commercial and open-source tools for automated detection of highly variable primate vocalizations
-  citation: >-
-    __2025__, submitted
-  links:
-    - label: >-
-        code
-      url: "https://github.com/janclemenslab/das"
 
 - year: 2025
   authors: >-
