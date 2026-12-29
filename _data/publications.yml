@@ -31,8 +31,12 @@
   title: >-
     Breaking through the noise in passive acoustic monitoring: Evaluating commercial and open-source tools for automated detection of highly variable primate vocalizations
   citation: >-
-    __2025__, accepted at American Journal of Primatology
+    __2025__, American Journal of Primatology
+  citation_url: "https://doi.org/10.1002/ajp.70234"
   links:
+    - label: >-
+        pdf
+      url: "/pdf/passos_2026_breaking.pdf"
     - label: >-
         code
       url: "https://github.com/janclemenslab/das"
